@@ -1,15 +1,13 @@
-## Encrypted pending edits • build 7
+## Faster sign-in • build 8
 
-Neural saves pending shared pages and property edits on your device before sending them. During an outage, wait for **Offline · draft saved**. On reconnect the open app retries. After restarting, sign in and choose **Retry pending edits**. A newer revision stops replay so you can download the remaining edits as unencrypted JSON and resolve the conflict. Protect that download.
+Configured Android and PC packages open directly to email and password sign-in. Check the displayed project before entering credentials. Use the dedicated workspace account. Local notes remain separate. Sign out to return to local data or choose **Use local workspace this time**.
 
-Keep your previous workspace password until pending edits have been recovered. Do not clear browser data or uninstall with pending work. Sign-in requires a connection. Retry interrupted file uploads separately.
+**The public interface update does not contain project settings.** To use preconfigured sign-in, install your configured APK over the previous installation or extract your configured desktop package. Back up your work before updating. Do not uninstall. Previously configured devices can continue using their saved project.
 
-On Android with the build 6 native shell or later, sign out after saving and use **Workspace settings → Check for updates → Update app**. You can also import the signed file below. Earlier shells need the signed build 7 APK installed over the existing app to enable sync. Back up first.
-
-Optional shared storage requires your own configured Supabase project and enrolled account. Local workspaces remain separate. Use synthetic data while hosted verification and physical phone testing are pending. Database administrators can read server content.
+On Android use **Workspace settings → Check for updates → Update app** after saving and signing out. You can also import the signed file below. Cloud access needs the build 6 or later native shell. Use synthetic data until device testing is complete.
 
 SHA-256 of neural.update
 
-`8d695d3e71e2219980e770c1849b2c1053990c6033ff2f648cf53684f0e57f9e`
+`067460197a2d18fc959b1e8e26f91fd60b783ee0c23397da822d44f478cf0345`
 
-[Download signed build 7 interface update](https://raw.githubusercontent.com/shadowbanner1/neural-updates/61bb33a1802d435030e8cf73813b191de579b440/neural.update)
+[Download signed build 8 interface update](https://raw.githubusercontent.com/shadowbanner1/neural-updates/fd4e72c7d607020d9765a6068aed27faa80f31e0/neural.update)
