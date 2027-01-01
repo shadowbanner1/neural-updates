@@ -1,9 +1,11 @@
-Neural Workspace now includes offline release history and open-source notices under Workspace settings.
+Neural Workspace now accepts **100 MiB per file** and **256 MiB of unique files per workspace**. Duplicate attachments share storage. Free disk space, browser storage and memory can limit capacity.
 
-From the signed Android build 3, open **Workspace settings → Check for updates → Update app**. To update offline, download **neural.update** and choose **Import update**. The app checks the signature and version before offering installation. This file updates the app inside the installed Android shell.
+On Android choose **Workspace settings → Check for updates → Update app**. You can also use **Import update** with the signed neural.update file. Keep a backup before updating.
 
-This is a test release. Use sample data and back up your workspace before updating. Local device storage is unencrypted. Physical Android testing is pending.
+PC and Android keep separate local workspaces. Use **Pages → Backup & restore** to transfer an encrypted snapshot privately. Android saves large backups in numbered parts of up to 128 MiB each. On the other device use build 5 or later, select all parts together under **Inspect backup**, and open the recovery copy. This creates a separate copy and does not merge changes.
 
 SHA-256 of neural.update
 
-`0f9abb6eeffd6f308cbce0e71ad80988f431e492dda8800878f590bc80deee1c`
+`b731ea1bfd17014764ad3acb5a8a631256af5d5f72b44598b3e4b20b1b3deef7`
+
+[Download signed build 5](https://raw.githubusercontent.com/shadowbanner1/neural-updates/ebc4d0bf3fd875ebc0f70660a145725e1373e676/neural.update)
