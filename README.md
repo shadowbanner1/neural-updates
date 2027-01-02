@@ -1,14 +1,14 @@
-## Backups, conflict recovery and Codex access • build 10
+## Larger attachments • Build 11
 
-- Start **Automatic backups** in Workspace settings each session. Neural keeps three encrypted device copies per workspace and saves changes at five-minute intervals. For more than 32 MiB of attachments, use manual backup. Keep an external copy and store your passphrase separately.
-- In **Pages → Backup & restore**, inspect or export device recovery points. Opening a recovery copy creates a separate unencrypted local workspace.
-- After an offline conflict, retry pending edits and save the conflicting page as a separate copy. Review remaining edits before discarding.
-- On a configured server, **Codex access** lets the signed-in owner enable or revoke ongoing access to all current and future active pages. Access stays off until explicitly enabled. Protect the key like a password. Direct ChatGPT sign-in is pending.
+- A workspace can now hold **up to 400 MiB of unique files**. A single file can use the entire remaining budget. Check the available space in Workspace settings or on a node. Shared storage adjusts to database usage and reserves space for notes and history.
+- Update **all devices** before adding more than 256 MiB total or a file above 100 MiB. Shared workspaces need the Build 11 database upgrade.
+- Large shared files over 8 MiB no longer download automatically for node previews. For direct Android exports above 150 MB, install the configured Build 11 APK over the existing app. Keep your local data by avoiding uninstall.
+- Use manual backups above 32 MiB of attachments. Large backups need extra memory. Save all numbered parts together.
 
-Back up your work and wait for **Synced** before signing out. On Android choose **Workspace settings → Check for updates → Update app**. You can also import the signed file below. This interface update includes no workspace configuration. Keep your existing installation.
+Back up your work and wait for **Synced** before signing out. On Android choose **Workspace settings → Check for updates → Update app**. You can also import the signed file below. This interface update includes no workspace configuration.
 
 SHA-256 of neural.update
 
-`38b43dc6b54800b0fe9ac31f8139673a0a0a4acd457f7b6943fcd356ea4089e4`
+`fc81fd03dc15555d6c91a4f4ae585593125edf24ffdaf45ac9da91706074dbb2`
 
-[Download signed build 10 interface update](https://raw.githubusercontent.com/shadowbanner1/neural-updates/4caeb3a99523e52a164f393c61cbdfbac57847bf/neural.update)
+[Download signed Build 11 interface update](https://raw.githubusercontent.com/shadowbanner1/neural-updates/9357fecd00284072be1d95c5d3b6945f2ea4508c/neural.update)
