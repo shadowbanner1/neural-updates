@@ -1,13 +1,13 @@
-## Faster sign-in • build 8
+## Animated graph additions • build 9
 
-Configured Android and PC packages open directly to email and password sign-in. Check the displayed project before entering credentials. Use the dedicated workspace account. Local notes remain separate. Sign out to return to local data or choose **Use local workspace this time**.
+New nodes pop into view and new links draw in over 650 milliseconds. This also works for additions received from other devices or authorized tools. With Graph visible, a connected workspace checks for changes about every five seconds. The animation uses no extra sync requests. Enable reduced motion on your device for instant changes.
 
-**The public interface update does not contain project settings.** To use preconfigured sign-in, install your configured APK over the previous installation or extract your configured desktop package. Back up your work before updating. Do not uninstall. Previously configured devices can continue using their saved project.
+Back up your work and wait for **Synced** before signing out. On Android choose **Workspace settings → Check for updates → Update app**. You can also import the signed file below. Keep your existing installation. This interface update includes no workspace configuration. Cloud access needs the build 6 or later native shell.
 
-On Android use **Workspace settings → Check for updates → Update app** after saving and signing out. You can also import the signed file below. Cloud access needs the build 6 or later native shell. Use synthetic data until device testing is complete.
+Desktop and phone browser tests used synthetic data. Physical Android testing remains open.
 
 SHA-256 of neural.update
 
-`067460197a2d18fc959b1e8e26f91fd60b783ee0c23397da822d44f478cf0345`
+`83a23c910409e7c28261a4243c23396641b5ca88513c462ee00d3b761c39c937`
 
-[Download signed build 8 interface update](https://raw.githubusercontent.com/shadowbanner1/neural-updates/fd4e72c7d607020d9765a6068aed27faa80f31e0/neural.update)
+[Download signed build 9 interface update](https://raw.githubusercontent.com/shadowbanner1/neural-updates/e99194a4564ad814e5e81a5bf5f65e55bd2e122c/neural.update)
