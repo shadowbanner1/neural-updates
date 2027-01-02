@@ -1,13 +1,14 @@
-## Animated graph additions • build 9
+## Backups, conflict recovery and Codex access • build 10
 
-New nodes pop into view and new links draw in over 650 milliseconds. This also works for additions received from other devices or authorized tools. With Graph visible, a connected workspace checks for changes about every five seconds. The animation uses no extra sync requests. Enable reduced motion on your device for instant changes.
+- Start **Automatic backups** in Workspace settings each session. Neural keeps three encrypted device copies per workspace and saves changes at five-minute intervals. For more than 32 MiB of attachments, use manual backup. Keep an external copy and store your passphrase separately.
+- In **Pages → Backup & restore**, inspect or export device recovery points. Opening a recovery copy creates a separate unencrypted local workspace.
+- After an offline conflict, retry pending edits and save the conflicting page as a separate copy. Review remaining edits before discarding.
+- On a configured server, **Codex access** lets the signed-in owner enable or revoke ongoing access to all current and future active pages. Access stays off until explicitly enabled. Protect the key like a password. Direct ChatGPT sign-in is pending.
 
-Back up your work and wait for **Synced** before signing out. On Android choose **Workspace settings → Check for updates → Update app**. You can also import the signed file below. Keep your existing installation. This interface update includes no workspace configuration. Cloud access needs the build 6 or later native shell.
-
-Desktop and phone browser tests used synthetic data. Physical Android testing remains open.
+Back up your work and wait for **Synced** before signing out. On Android choose **Workspace settings → Check for updates → Update app**. You can also import the signed file below. This interface update includes no workspace configuration. Keep your existing installation.
 
 SHA-256 of neural.update
 
-`83a23c910409e7c28261a4243c23396641b5ca88513c462ee00d3b761c39c937`
+`38b43dc6b54800b0fe9ac31f8139673a0a0a4acd457f7b6943fcd356ea4089e4`
 
-[Download signed build 9 interface update](https://raw.githubusercontent.com/shadowbanner1/neural-updates/e99194a4564ad814e5e81a5bf5f65e55bd2e122c/neural.update)
+[Download signed build 10 interface update](https://raw.githubusercontent.com/shadowbanner1/neural-updates/4caeb3a99523e52a164f393c61cbdfbac57847bf/neural.update)
