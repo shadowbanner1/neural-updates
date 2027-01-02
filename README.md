@@ -1,14 +1,15 @@
-## Larger attachments • Build 11
+## Storage warnings and Notion import • Build 12
 
-- A workspace can now hold **up to 400 MiB of unique files**. A single file can use the entire remaining budget. Check the available space in Workspace settings or on a node. Shared storage adjusts to database usage and reserves space for notes and history.
-- Update **all devices** before adding more than 256 MiB total or a file above 100 MiB. Shared workspaces need the Build 11 database upgrade.
-- Large shared files over 8 MiB no longer download automatically for node previews. For direct Android exports above 150 MB, install the configured Build 11 APK over the existing app. Keep your local data by avoiding uninstall.
-- Use manual backups above 32 MiB of attachments. Large backups need extra memory. Save all numbered parts together.
+- Attachment panels and Workspace settings now warn at 75%, 90%, 95% and full capacity. Shared storage uses current upload space, which can be lower than the remaining file quota.
+- In local mode choose **Pages → Backup & restore → Import from Notion**. Select a Notion **Markdown & CSV** ZIP exported with subpages and files. Review the counts, page titles and warnings before choosing **Create local Notion copy**.
+- The copy stays on this device, unencrypted and separate from cloud sync. Return to the original workspace at any time. Reopen the last import from the same panel and keep a separate encrypted backup.
+- CSV rows become pages with text properties. Check unresolved references and formatting. Permissions, comments, timestamps, formulas and views are not recreated. Keep your original export.
+- The desktop plugin was tested with an isolated Codex client and synthetic notes. ChatGPT requires a compatible connected client.
 
-Back up your work and wait for **Synced** before signing out. On Android choose **Workspace settings → Check for updates → Update app**. You can also import the signed file below. This interface update includes no workspace configuration.
+Back up your work and wait for **Synced** before signing out. On Android choose **Workspace settings → Check for updates → Update app**. You can also import the signed file below. This update includes no workspace configuration.
 
 SHA-256 of neural.update
 
-`fc81fd03dc15555d6c91a4f4ae585593125edf24ffdaf45ac9da91706074dbb2`
+`ad033220454a9bd7fd5fc7361201bbac77fd2f0839067451953a8ce0f8dcfe6e`
 
-[Download signed Build 11 interface update](https://raw.githubusercontent.com/shadowbanner1/neural-updates/9357fecd00284072be1d95c5d3b6945f2ea4508c/neural.update)
+[Download signed Build 12 interface update](https://raw.githubusercontent.com/shadowbanner1/neural-updates/bd9e99607df019eb1c216952bc5a07acd6b679b3/neural.update)
